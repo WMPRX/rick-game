@@ -1,0 +1,15 @@
+{
+  "name": "farmer",
+  "seed": 61,
+  "head": {"shape": "round", "scale": 1.2},
+  "hair": {"style": "short", "color": "#C88A3A"},
+  "hat": {"type": "straw", "color": "#E8C46A", "band": "#C8402E"},
+  "face": {"brows": "arc"},
+  "torso": {"color": "#C8402E", "patterns": [
+    {"type": "vest", "color": "#3A6AB0"},
+    {"type": "pockets", "color": "#2A4A80", "y": 260},
+    {"type": "bottom", "color": "#3A6AB0", "top": 440}
+  ]},
+  "extras": [{"type": "scarf", "color": "#F2D24A"}],
+  "shoes": "#5A3A2A"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "captain",
+  "seed": 11,
+  "height": 1.0,
+  "head": {"shape": "round", "scale": 1.2},
+  "skin": "#FEF9F6",
+  "hair": {"style": "sides", "color": "#7E7886"},
+  "hat": {"type": "captain", "color": "#2E4890", "band": "#E8B84A", "brim": "#1E1A26"},
+  "face": {"brows": "arc", "moustache": "#C6C1CC"},
+  "beard": "#A7A2AE",
+  "torso": {"color": "#2B4588", "patterns": [
+    {"type": "lapels", "color": "#1A2858"},
+    {"type": "buttons", "color": "#E8B84A", "rows": 3},
+    {"type": "belt", "color": "#2A1E1A", "buckle": "#E8B84A"},
+    {"type": "bottom", "color": "#1E3266", "top": 446}
+  ]},
+  "extras": [{"type": "epaulettes", "color": "#E8B84A"}],
+  "shoes": "#2B1F2D"
+}

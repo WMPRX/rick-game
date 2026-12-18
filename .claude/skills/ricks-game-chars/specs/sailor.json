@@ -1,0 +1,14 @@
+{
+  "name": "sailor",
+  "seed": 21,
+  "head": {"shape": "round", "scale": 1.2},
+  "hair": {"style": "short", "color": "#3A2A22"},
+  "hat": {"type": "beanie", "color": "#C8382E", "band": "#A82C24"},
+  "face": {"brows": "arc", "blush": true},
+  "torso": {"color": "#FFFFFF", "patterns": [
+    {"type": "stripes", "color": "#2E58B8", "count": 5, "width": 32, "top": 60, "bottom": 440},
+    {"type": "kerchief", "color": "#D8463C"},
+    {"type": "bottom", "color": "#1E3266", "top": 452}
+  ]},
+  "shoes": "#2B1F2D"
+}

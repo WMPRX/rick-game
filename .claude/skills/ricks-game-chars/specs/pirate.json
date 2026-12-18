@@ -1,0 +1,17 @@
+{
+  "name": "pirate",
+  "seed": 81,
+  "height": 1.05,
+  "head": {"shape": "wide", "scale": 1.2},
+  "hair": {"style": "long", "color": "#2A1E1A"},
+  "hat": {"type": "bandana", "color": "#B42A24"},
+  "face": {"brows": "leaf", "moustache": "#2A1E1A"},
+  "beard": "#2A1E1A",
+  "torso": {"color": "#F2E6D0", "patterns": [
+    {"type": "vest", "color": "#2A1E1A"},
+    {"type": "sash", "color": "#B42A24"},
+    {"type": "belt", "color": "#5A3A2A", "buckle": "#E8B84A"},
+    {"type": "bottom", "color": "#3A2A4A", "top": 456}
+  ]},
+  "shoes": "#2B1F2D"
+}

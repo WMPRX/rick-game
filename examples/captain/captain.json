@@ -1,0 +1,314 @@
+{
+ "name": "captain",
+ "height": 1.0,
+ "forward": "+Z (glTF/Godot/Unity)",
+ "up": "+Y",
+ "fps": 30,
+ "files": {
+  "glb": "captain.glb",
+  "fbx": "captain.fbx",
+  "body_texture": "captain_body.png",
+  "face_texture": "captain_face.png"
+ },
+ "materials": {
+  "body": "captain_body",
+  "face": "captain_face"
+ },
+ "faces": [
+  "deadpan",
+  "blink",
+  "sus",
+  "smug",
+  "shock",
+  "happy",
+  "panic",
+  "talk"
+ ],
+ "face_tiles": 8,
+ "face_tile_px": 256,
+ "clips": {
+  "Idle": {
+   "frames": 60,
+   "seconds": 2.0,
+   "loop": true,
+   "face_events": [
+    [
+     0,
+     "deadpan"
+    ]
+   ],
+   "talk": false
+  },
+  "Walk": {
+   "frames": 32,
+   "seconds": 1.067,
+   "loop": true,
+   "face_events": [
+    [
+     0,
+     "deadpan"
+    ]
+   ],
+   "talk": false
+  },
+  "Run": {
+   "frames": 20,
+   "seconds": 0.667,
+   "loop": true,
+   "face_events": [
+    [
+     0,
+     "sus"
+    ]
+   ],
+   "talk": false
+  },
+  "Jump": {
+   "frames": 30,
+   "seconds": 1.0,
+   "loop": false,
+   "face_events": [
+    [
+     0,
+     "deadpan"
+    ],
+    [
+     5,
+     "sus"
+    ],
+    [
+     10,
+     "happy"
+    ],
+    [
+     26,
+     "deadpan"
+    ]
+   ],
+   "talk": false
+  },
+  "Wave": {
+   "frames": 40,
+   "seconds": 1.333,
+   "loop": true,
+   "face_events": [
+    [
+     0,
+     "happy"
+    ]
+   ],
+   "talk": false
+  },
+  "Point": {
+   "frames": 24,
+   "seconds": 0.8,
+   "loop": false,
+   "face_events": [
+    [
+     0,
+     "deadpan"
+    ],
+    [
+     8,
+     "smug"
+    ]
+   ],
+   "talk": false
+  },
+  "Cheer": {
+   "frames": 30,
+   "seconds": 1.0,
+   "loop": true,
+   "face_events": [
+    [
+     0,
+     "happy"
+    ]
+   ],
+   "talk": false
+  },
+  "Hit": {
+   "frames": 20,
+   "seconds": 0.667,
+   "loop": false,
+   "face_events": [
+    [
+     0,
+     "shock"
+    ],
+    [
+     12,
+     "panic"
+    ]
+   ],
+   "talk": false
+  },
+  "Talk": {
+   "frames": 40,
+   "seconds": 1.333,
+   "loop": true,
+   "face_events": [
+    [
+     0,
+     "deadpan"
+    ]
+   ],
+   "talk": true
+  }
+ },
+ "bones": [
+  "Root",
+  "Hips",
+  "Spine",
+  "Chest",
+  "Neck",
+  "Head",
+  "LeftShoulder",
+  "LeftUpperArm",
+  "LeftLowerArm",
+  "LeftHand",
+  "LeftUpperLeg",
+  "LeftLowerLeg",
+  "LeftFoot",
+  "RightShoulder",
+  "RightUpperArm",
+  "RightLowerArm",
+  "RightHand",
+  "RightUpperLeg",
+  "RightLowerLeg",
+  "RightFoot"
+ ],
+ "triangles": 6384,
+ "ink": "#2B1F2D",
+ "shade": "#B9AECB",
+ "clip_list": [
+  {
+   "name": "Idle",
+   "frames": 60,
+   "loop": true,
+   "talk": false,
+   "face_events": [
+    {
+     "frame": 0,
+     "face": "deadpan"
+    }
+   ]
+  },
+  {
+   "name": "Walk",
+   "frames": 32,
+   "loop": true,
+   "talk": false,
+   "face_events": [
+    {
+     "frame": 0,
+     "face": "deadpan"
+    }
+   ]
+  },
+  {
+   "name": "Run",
+   "frames": 20,
+   "loop": true,
+   "talk": false,
+   "face_events": [
+    {
+     "frame": 0,
+     "face": "sus"
+    }
+   ]
+  },
+  {
+   "name": "Jump",
+   "frames": 30,
+   "loop": false,
+   "talk": false,
+   "face_events": [
+    {
+     "frame": 0,
+     "face": "deadpan"
+    },
+    {
+     "frame": 5,
+     "face": "sus"
+    },
+    {
+     "frame": 10,
+     "face": "happy"
+    },
+    {
+     "frame": 26,
+     "face": "deadpan"
+    }
+   ]
+  },
+  {
+   "name": "Wave",
+   "frames": 40,
+   "loop": true,
+   "talk": false,
+   "face_events": [
+    {
+     "frame": 0,
+     "face": "happy"
+    }
+   ]
+  },
+  {
+   "name": "Point",
+   "frames": 24,
+   "loop": false,
+   "talk": false,
+   "face_events": [
+    {
+     "frame": 0,
+     "face": "deadpan"
+    },
+    {
+     "frame": 8,
+     "face": "smug"
+    }
+   ]
+  },
+  {
+   "name": "Cheer",
+   "frames": 30,
+   "loop": true,
+   "talk": false,
+   "face_events": [
+    {
+     "frame": 0,
+     "face": "happy"
+    }
+   ]
+  },
+  {
+   "name": "Hit",
+   "frames": 20,
+   "loop": false,
+   "talk": false,
+   "face_events": [
+    {
+     "frame": 0,
+     "face": "shock"
+    },
+    {
+     "frame": 12,
+     "face": "panic"
+    }
+   ]
+  },
+  {
+   "name": "Talk",
+   "frames": 40,
+   "loop": true,
+   "talk": true,
+   "face_events": [
+    {
+     "frame": 0,
+     "face": "deadpan"
+    }
+   ]
+  }
+ ]
+}

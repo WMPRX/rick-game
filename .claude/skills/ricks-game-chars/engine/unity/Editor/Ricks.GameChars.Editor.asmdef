@@ -1,0 +1,7 @@
+{
+  "name": "Ricks.GameChars.Editor",
+  "rootNamespace": "Ricks.GameChars.EditorTools",
+  "references": ["Ricks.GameChars"],
+  "includePlatforms": ["Editor"],
+  "autoReferenced": true
+}

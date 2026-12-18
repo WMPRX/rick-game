@@ -1,0 +1,17 @@
+{
+  "name": "king",
+  "seed": 31,
+  "head": {"shape": "egg", "scale": 1.2},
+  "hair": {"style": "sides", "color": "#EDE6F2"},
+  "hat": {"type": "crown", "color": "#3AA0D8"},
+  "face": {"brows": "leaf", "moustache": "#FFFFFF"},
+  "beard": "#F4F0F6",
+  "torso": {"color": "#C8342C", "patterns": [
+    {"type": "placket", "color": "#E8B84A", "width": 14},
+    {"type": "emblem", "color": "#E8B84A", "y": 200, "r": 44, "inner": "#3AA0D8"},
+    {"type": "belt", "color": "#E8B84A", "buckle": "#3AA0D8"},
+    {"type": "bottom", "color": "#8A1C1C", "top": 452}
+  ]},
+  "extras": [{"type": "collar", "color": "#FFFFFF"}],
+  "shoes": "#8A1C1C"
+}

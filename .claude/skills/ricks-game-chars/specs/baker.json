@@ -1,0 +1,40 @@
+{
+  "name": "baker",
+  "seed": 51,
+  "head": {
+    "shape": "wide",
+    "scale": 1.2
+  },
+  "hair": {
+    "style": "short",
+    "color": "#8A5A3A"
+  },
+  "hat": {
+    "type": "chef"
+  },
+  "face": {
+    "brows": "arc",
+    "blush": true,
+    "moustache": "#8A5A3A"
+  },
+  "torso": {
+    "color": "#F6F0F4",
+    "patterns": [
+      {
+        "type": "buttons",
+        "color": "#E8B84A",
+        "rows": 3
+      },
+      {
+        "type": "apron",
+        "color": "#F2C9D6"
+      },
+      {
+        "type": "bottom",
+        "color": "#5A5A6A",
+        "top": 456
+      }
+    ]
+  },
+  "shoes": "#2B1F2D"
+}

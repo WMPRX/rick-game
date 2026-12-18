@@ -1,0 +1,14 @@
+{
+  "name": "knight",
+  "seed": 41,
+  "head": {"shape": "round", "scale": 1.2},
+  "hat": {"type": "helmet", "color": "#AEB6C6", "band": "#808A9E", "brim": "#D8463C"},
+  "face": {"brows": "leaf"},
+  "torso": {"color": "#C8CEDA", "patterns": [
+    {"type": "cross", "color": "#D8463C"},
+    {"type": "belt", "color": "#5A3A2A", "buckle": "#E8B84A"},
+    {"type": "bottom", "color": "#808A9E", "top": 452}
+  ]},
+  "extras": [{"type": "epaulettes", "color": "#AEB6C6"}],
+  "shoes": "#808A9E"
+}

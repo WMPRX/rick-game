@@ -1,0 +1,15 @@
+{
+  "name": "scholar",
+  "seed": 71,
+  "head": {"shape": "egg", "scale": 1.25},
+  "hair": {"style": "bob", "color": "#77717F", "bun": true},
+  "face": {"brows": "arc", "glasses": true},
+  "torso": {"color": "#A08458", "patterns": [
+    {"type": "vneck", "color": "#F6F0F4"},
+    {"type": "tie", "color": "#7A3EAE"},
+    {"type": "lapels", "color": "#7A6040"},
+    {"type": "bottom", "color": "#664E34", "top": 452}
+  ]},
+  "extras": [{"type": "backpack", "color": "#7A3EAE", "color2": "#5A2888"}],
+  "shoes": "#2B1F2D"
+}
